@@ -1,0 +1,6 @@
+{
+  "name": "Árbol del Conocimiento",
+  "description": "Sistema Ontológico-Epistémico del Conocimiento Humano. Un ecosistema interactivo para explorar las 9 raíces de la experiencia humana, sus capas de abstracción y emergencias funcionales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
